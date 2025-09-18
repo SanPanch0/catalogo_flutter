@@ -1,0 +1,4 @@
+Producto: Vestido Elegante
+Descripción: Vestido de algodón suave con diseño moderno y delicado.
+Tallas: S, M, L
+Precio: S/ 120.00

@@ -1,0 +1,4 @@
+Producto: Camisa Casual
+Descripción: Camisa de manga larga 100% algodón, ligera y cómoda.
+Tallas: M, L, XL
+Precio: S/ 90.00
